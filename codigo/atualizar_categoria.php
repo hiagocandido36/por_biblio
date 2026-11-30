@@ -22,5 +22,3 @@ mysqli_stmt_execute($comando);
 header("Location: listar_categorias.php");
 exit;
 ?>
-
-
